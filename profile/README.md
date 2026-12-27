@@ -37,6 +37,6 @@ A free 3D boxing game in your browser. Fight the AI or a friend online.
 
 <div align="center">
 
-**[b0x3.com](https://www.b0x3.com)** · [How to play](https://www.b0x3.com/how-to-play) · [Ranking](https://www.b0x3.com/ranking) · [Sponsor](https://www.b0x3.com/sponsor) · [X](https://x.com/B0x3_com) · [Instagram](https://www.instagram.com/b0x3_com/) · [LinkedIn](https://www.linkedin.com/company/b0x3/) · [YouTube](https://www.youtube.com/@B0x3_com)
+**[b0x3.com](https://www.b0x3.com)** · [How to play](https://www.b0x3.com/how-to-play) · [Ranking](https://www.b0x3.com/ranking) · [Sponsor](https://www.b0x3.com/sponsor) · [X](https://x.com/B0x3_com) · [Instagram](https://www.instagram.com/b0x3_com/) · [LinkedIn](https://www.linkedin.com/company/b0x3/) · [Facebook](https://www.facebook.com/box3com) · [YouTube](https://www.youtube.com/@B0x3_com)
 
 </div>
